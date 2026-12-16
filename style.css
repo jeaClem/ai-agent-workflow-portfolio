@@ -284,3 +284,32 @@ footer {
 section {
     scroll-margin-top: 130px;
 }
+
+/* Language switch */
+.language-switch {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-left: 18px;
+    flex-shrink: 0;
+}
+
+.language-switch span {
+    color: #555;
+    font-size: 11px;
+}
+
+.lang-btn {
+    background: transparent;
+    border: none;
+    padding: 4px 2px;
+    color: #777;
+    font-size: 11px;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.lang-btn:hover,
+.lang-btn.active {
+    color: #e0e0e0;
+}
