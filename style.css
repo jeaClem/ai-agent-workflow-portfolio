@@ -313,3 +313,12 @@ section {
 .lang-btn.active {
     color: #e0e0e0;
 }
+
+.project-card p {
+    line-height: 1.8;
+    margin-bottom: 16px;
+}
+
+.project-card p:last-of-type {
+    margin-bottom: 0;
+}
