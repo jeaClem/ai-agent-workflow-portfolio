@@ -397,3 +397,17 @@ section {
     outline: 2px solid #aaa;
     outline-offset: 4px;
 }
+
+/* Expertise cards – soft silver reverse side */
+
+.expertise-card-back {
+    background-color: #D9DCDF;
+    color: #34383D;
+    border-radius: inherit;
+}
+
+.expertise-card-back strong,
+.expertise-card-back span,
+.expertise-card-back small {
+    color: #34383D;
+}
