@@ -322,3 +322,78 @@ section {
 .project-card p:last-of-type {
     margin-bottom: 0;
 }
+
+/* Expertise flip cards */
+
+.expertise-card {
+    display: block;
+    width: 100%;
+    min-height: 270px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+    perspective: 1000px;
+}
+
+.expertise-card-inner {
+    position: relative;
+    display: block;
+    width: 100%;
+    min-height: 270px;
+    transform-style: preserve-3d;
+    transition: transform 0.6s ease;
+}
+
+.expertise-card.is-flipped .expertise-card-inner {
+    transform: rotateY(180deg);
+}
+
+.expertise-card-front,
+.expertise-card-back {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 26px;
+    border: 1px solid #444;
+    background: #111;
+    box-sizing: border-box;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+}
+
+.expertise-card-front strong,
+.expertise-card-back strong {
+    font-size: 1.05rem;
+    color: #d0d0d0;
+}
+
+.expertise-card-front span,
+.expertise-card-back span {
+    display: block;
+    line-height: 1.7;
+    color: #bdbdbd;
+}
+
+.expertise-card-front small,
+.expertise-card-back small {
+    color: #999;
+    font-size: 0.8rem;
+    letter-spacing: 0.04em;
+}
+
+.expertise-card-back {
+    transform: rotateY(180deg);
+    background: #181818;
+}
+
+.expertise-card:focus-visible {
+    outline: 2px solid #aaa;
+    outline-offset: 4px;
+}

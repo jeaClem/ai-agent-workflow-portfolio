@@ -130,90 +130,323 @@
     </div>
 </section>
 
-<section id="expertise">
+<!--
 
-    <h2 data-en="Areas of Expertise"
-        data-fr="Domaines d’expertise">
+<article class="expertise-card">
+    <div class="expertise-card-inner">
+
+        <div class="expertise-card-front">
+            <h3 data-en="Business Use Case Analysis"
+                data-fr="Analyse des besoins métier">
+                Business Use Case Analysis
+            </h3>
+
+            <p
+                data-en="Analysing business needs, objectives and potential AI applications."
+                data-fr="Analyser les besoins métier, les objectifs et les applications potentielles de l’IA.">
+                Analysing business needs, objectives and potential AI applications.
+            </p>
+
+            <button type="button" class="flip-trigger"
+                data-en="Discover more ↗"
+                data-fr="En savoir plus ↗">
+                Discover more ↗
+            </button>
+        </div>
+
+        <div class="expertise-card-back">
+            <h3 data-en="How I approach it"
+                data-fr="Mon approche">
+                How I approach it
+            </h3>
+
+            <p
+                data-en="I start by understanding the business context and clarifying the actual problem to be solved. I examine operational needs, objectives and constraints, identify relevant use cases, and assess whether AI is an appropriate approach. The goal is to establish a clear, justified direction before moving into solution design."
+                data-fr="Je commence par comprendre le contexte métier et clarifier le problème réel à résoudre. J’examine les besoins opérationnels, les objectifs et les contraintes, identifie les cas d’usage pertinents et évalue si l’IA constitue une approche adaptée. L’objectif est de définir une orientation claire et justifiée avant de passer à la conception de la solution.">
+                I start by understanding the business context and clarifying the actual problem to be solved. I examine operational needs, objectives and constraints, identify relevant use cases, and assess whether AI is an appropriate approach. The goal is to establish a clear, justified direction before moving into solution design.
+            </p>
+
+            <button type="button" class="flip-trigger"
+                data-en="← Back"
+                data-fr="← Retour">
+                ← Back
+            </button>
+        </div>
+
+    </div>
+</article>
+
+-->
+       
+<section id="expertise" class="expertise-section">
+    <h2 data-en="Areas of Expertise" data-fr="Domaines d’expertise">
         Areas of Expertise
     </h2>
 
     <div class="expertise-grid">
 
-        <article>
-            <h3 data-en="Business Use Case Analysis"
-                data-fr="Analyse des besoins métier">
-                Business Use Case Analysis
-            </h3>
-            <p
-                data-en="Analysing business requirements, identifying operational problems and assessing where AI can provide relevant and practical value."
-                data-fr="Analyser les besoins métier, identifier les problèmes opérationnels et évaluer dans quels domaines l’IA peut apporter une valeur pertinente et concrète.">
-                Analysing business requirements, identifying operational problems and assessing where AI can provide relevant and practical value.
-            </p>
-        </article>
+        <button type="button" class="expertise-card" aria-pressed="false">
+            <span class="expertise-card-inner">
+                <span class="expertise-card-front">
+                    <strong>Business Use Case Analysis</strong>
+                    <span data-en="Analysing business requirements, identifying operational problems and assessing where AI can provide relevant and practical value."
+                          data-fr="Analyser les besoins métier, identifier les problèmes opérationnels et évaluer où l’IA peut apporter une valeur concrète et pertinente.">
+                        Analysing business requirements, identifying operational problems and assessing where AI can provide relevant and practical value.
+                    </span>
+                    <small data-en="Discover more ↗" data-fr="En savoir plus ↗">Discover more ↗</small>
+                </span>
+                <span class="expertise-card-back">
+                    <strong data-en="Start with the need" data-fr="Partir du besoin">Start with the need</strong>
+                    <span data-en="Clarify the operational problem, intended user and decision the system must support before selecting an AI approach."
+                          data-fr="Clarifier le problème opérationnel, l’utilisateur concerné et la décision que le système doit soutenir avant de choisir une approche IA.">
+                        Clarify the operational problem, intended user and decision the system must support before selecting an AI approach.
+                    </span>
+                    <small data-en="Back ↶" data-fr="Retour ↶">Back ↶</small>
+                </span>
+            </span>
+        </button>
 
-        <article>
-            <h3 data-en="AI Agent & Workflow Design"
-                data-fr="Conception d’agents IA et de workflows">
-                AI Agent & Workflow Design
-            </h3>
-            <p
-                data-en="Structuring agent responsibilities, task sequences, workflow logic and interactions between AI components and human decision-makers."
-                data-fr="Structurer les responsabilités des agents, les séquences de tâches, la logique des workflows et les interactions entre les composants IA et les décideurs humains.">
-                Structuring agent responsibilities, task sequences, workflow logic and interactions between AI components and human decision-makers.
-            </p>
-        </article>
+        <button type="button" class="expertise-card" aria-pressed="false">
+            <span class="expertise-card-inner">
+                <span class="expertise-card-front">
+                    <strong>AI Agent & Workflow Design</strong>
+                    <span data-en="Structuring agent responsibilities, task sequences, workflow logic and interactions between AI components and human decision-makers."
+                          data-fr="Structurer les responsabilités des agents, les séquences de tâches, la logique des workflows et les interactions avec les décideurs humains.">
+                        Structuring agent responsibilities, task sequences, workflow logic and interactions between AI components and human decision-makers.
+                    </span>
+                    <small data-en="Discover more ↗" data-fr="En savoir plus ↗">Discover more ↗</small>
+                </span>
+                <span class="expertise-card-back">
+                    <strong data-en="Structure the process" data-fr="Structurer le processus">Structure the process</strong>
+                    <span data-en="Break the work into defined tasks, assign responsibilities, map interactions and identify where human review is needed."
+                          data-fr="Décomposer le travail en tâches définies, répartir les responsabilités, organiser les interactions et déterminer où une vérification humaine est nécessaire.">
+                        Break the work into defined tasks, assign responsibilities, map interactions and identify where human review is needed.
+                    </span>
+                    <small data-en="Back ↶" data-fr="Retour ↶">Back ↶</small>
+                </span>
+            </span>
+        </button>
 
-        <article>
-            <h3 data-en="LLM Systems & Prompt Design"
-                data-fr="Systèmes LLM et conception de prompts">
-                LLM Systems & Prompt Design
-            </h3>
-            <p
-                data-en="Designing structured prompts, system instructions and task-specific guidance to improve LLM consistency, output relevance and task execution."
-                data-fr="Concevoir des prompts structurés, des instructions système et des consignes adaptées aux tâches afin d’améliorer la cohérence des LLM, la pertinence des résultats et l’exécution des tâches.">
-                Designing structured prompts, system instructions and task-specific guidance to improve LLM consistency, output relevance and task execution.
-            </p>
-        </article>
+        <button type="button" class="expertise-card" aria-pressed="false">
+            <span class="expertise-card-inner">
+                <span class="expertise-card-front">
+                    <strong>LLM Systems & Prompt Design</strong>
+                    <span data-en="Designing structured prompts, system instructions and task-specific guidance to improve LLM consistency and output relevance."
+                          data-fr="Concevoir des prompts structurés, des instructions système et des consignes adaptées pour améliorer la cohérence des LLM et la pertinence des résultats.">
+                        Designing structured prompts, system instructions and task-specific guidance to improve LLM consistency and output relevance.
+                    </span>
+                    <small data-en="Discover more ↗" data-fr="En savoir plus ↗">Discover more ↗</small>
+                </span>
+                <span class="expertise-card-back">
+                    <strong data-en="Define clear instructions" data-fr="Définir des consignes claires">Define clear instructions</strong>
+                    <span data-en="Set task boundaries, expected outputs and precise instructions so each LLM step has a clear purpose."
+                          data-fr="Définir les limites des tâches, les résultats attendus et des instructions précises afin que chaque étape du LLM ait un objectif clair.">
+                        Set task boundaries, expected outputs and precise instructions so each LLM step has a clear purpose.
+                    </span>
+                    <small data-en="Back ↶" data-fr="Retour ↶">Back ↶</small>
+                </span>
+            </span>
+        </button>
 
-        <article>
-            <h3 data-en="AI Evaluation"
-                data-fr="Évaluation de l’IA">
-                AI Evaluation
-            </h3>
-            <p
-                data-en="Defining evaluation criteria, testing AI outputs, analysing errors and inconsistencies, and assessing performance against expected requirements."
-                data-fr="Définir des critères d’évaluation, tester les résultats de l’IA, analyser les erreurs et les incohérences, et évaluer les performances au regard des exigences attendues.">
-                Defining evaluation criteria, testing AI outputs, analysing errors and inconsistencies, and assessing performance against expected requirements.
-            </p>
-        </article>
+        <button type="button" class="expertise-card" aria-pressed="false">
+            <span class="expertise-card-inner">
+                <span class="expertise-card-front">
+                    <strong>AI Evaluation</strong>
+                    <span data-en="Defining evaluation criteria, testing AI outputs, analysing errors and assessing performance against expected requirements."
+                          data-fr="Définir des critères d’évaluation, tester les résultats de l’IA, analyser les erreurs et évaluer les performances au regard des exigences.">
+                        Defining evaluation criteria, testing AI outputs, analysing errors and assessing performance against expected requirements.
+                    </span>
+                    <small data-en="Discover more ↗" data-fr="En savoir plus ↗">Discover more ↗</small>
+                </span>
+                <span class="expertise-card-back">
+                    <strong data-en="Test before acceptance" data-fr="Tester avant validation">Test before acceptance</strong>
+                    <span data-en="Compare outputs with defined requirements, document inconsistencies and identify limitations that need attention."
+                          data-fr="Comparer les résultats aux exigences définies, documenter les incohérences et repérer les limites qui nécessitent une attention particulière.">
+                        Compare outputs with defined requirements, document inconsistencies and identify limitations that need attention.
+                    </span>
+                    <small data-en="Back ↶" data-fr="Retour ↶">Back ↶</small>
+                </span>
+            </span>
+        </button>
 
-        <article>
-            <h3 data-en="Human Oversight"
-                data-fr="Supervision humaine">
-                Human Oversight
-            </h3>
-            <p
-                data-en="Establishing human review points, validation responsibilities and decision controls throughout AI-driven workflows to maintain accountability and appropriate human intervention."
-                data-fr="Définir les points de contrôle humain, les responsabilités de validation et les mécanismes de décision tout au long des workflows intégrant l’IA afin de garantir la responsabilité et une intervention humaine adaptée.">
-                Establishing human review points, validation responsibilities and decision controls throughout AI-driven workflows to maintain accountability and appropriate human intervention.
-            </p>
-        </article>
+        <button type="button" class="expertise-card" aria-pressed="false">
+            <span class="expertise-card-inner">
+                <span class="expertise-card-front">
+                    <strong>Human Oversight</strong>
+                    <span data-en="Establishing human review points, validation responsibilities and decision controls throughout AI-driven workflows."
+                          data-fr="Définir les points de contrôle humain, les responsabilités de validation et les mécanismes de décision dans les workflows intégrant l’IA.">
+                        Establishing human review points, validation responsibilities and decision controls throughout AI-driven workflows.
+                    </span>
+                    <small data-en="Discover more ↗" data-fr="En savoir plus ↗">Discover more ↗</small>
+                </span>
+                <span class="expertise-card-back">
+                    <strong data-en="Keep people accountable" data-fr="Maintenir la responsabilité humaine">Keep people accountable</strong>
+                    <span data-en="Ensure that people can review evidence, validate outputs and retain responsibility for final decisions."
+                          data-fr="Veiller à ce que les personnes puissent examiner les éléments de preuve, valider les résultats et conserver la responsabilité des décisions finales.">
+                        Ensure that people can review evidence, validate outputs and retain responsibility for final decisions.
+                    </span>
+                    <small data-en="Back ↶" data-fr="Retour ↶">Back ↶</small>
+                </span>
+            </span>
+        </button>
 
-        <article>
-            <h3 data-en="Evidence Traceability"
-                data-fr="Traçabilité des éléments de preuve">
-                Evidence Traceability
-            </h3>
-            <p
-                data-en="Tracing AI-generated findings back to their source evidence, documenting information gaps and conflicting data, and maintaining clear links between evidence, analysis and conclusions."
-                data-fr="Assurer la traçabilité des constats générés par l’IA jusqu’à leurs sources, documenter les informations manquantes et les données contradictoires, et maintenir des liens clairs entre les éléments de preuve, l’analyse et les conclusions.">
-                Tracing AI-generated findings back to their source evidence, documenting information gaps and conflicting data, and maintaining clear links between evidence, analysis and conclusions.
-            </p>
-        </article>
+        <button type="button" class="expertise-card" aria-pressed="false">
+            <span class="expertise-card-inner">
+                <span class="expertise-card-front">
+                    <strong>Evidence Traceability</strong>
+                    <span data-en="Tracing AI-generated findings to source evidence, documenting information gaps and conflicting data."
+                          data-fr="Relier les constats générés par l’IA aux sources, documenter les informations manquantes et les données contradictoires.">
+                        Tracing AI-generated findings to source evidence, documenting information gaps and conflicting data.
+                    </span>
+                    <small data-en="Discover more ↗" data-fr="En savoir plus ↗">Discover more ↗</small>
+                </span>
+                <span class="expertise-card-back">
+                    <strong data-en="Keep evidence connected" data-fr="Garder le lien avec les preuves">Keep evidence connected</strong>
+                    <span data-en="Maintain clear links between source material, analysis and findings, including information that could not be established."
+                          data-fr="Maintenir des liens clairs entre les sources, l’analyse et les constats, y compris lorsque certaines informations n’ont pas pu être établies.">
+                        Maintain clear links between source material, analysis and findings, including information that could not be established.
+                    </span>
+                    <small data-en="Back ↶" data-fr="Retour ↶">Back ↶</small>
+                </span>
+            </span>
+        </button>
+
+    </div>
+</section><section id="expertise" class="expertise-section">
+    <h2 data-en="Areas of Expertise" data-fr="Domaines d’expertise">
+        Areas of Expertise
+    </h2>
+
+    <div class="expertise-grid">
+
+        <button type="button" class="expertise-card" aria-pressed="false">
+            <span class="expertise-card-inner">
+                <span class="expertise-card-front">
+                    <strong>Business Use Case Analysis</strong>
+                    <span data-en="Analysing business requirements, identifying operational problems and assessing where AI can provide relevant and practical value."
+                          data-fr="Analyser les besoins métier, identifier les problèmes opérationnels et évaluer où l’IA peut apporter une valeur concrète et pertinente.">
+                        Analysing business requirements, identifying operational problems and assessing where AI can provide relevant and practical value.
+                    </span>
+                    <small data-en="Discover more ↗" data-fr="En savoir plus ↗">Discover more ↗</small>
+                </span>
+                <span class="expertise-card-back">
+                    <strong data-en="Start with the need" data-fr="Partir du besoin">Start with the need</strong>
+                    <span data-en="Clarify the operational problem, intended user and decision the system must support before selecting an AI approach."
+                          data-fr="Clarifier le problème opérationnel, l’utilisateur concerné et la décision que le système doit soutenir avant de choisir une approche IA.">
+                        Clarify the operational problem, intended user and decision the system must support before selecting an AI approach.
+                    </span>
+                    <small data-en="Back ↶" data-fr="Retour ↶">Back ↶</small>
+                </span>
+            </span>
+        </button>
+
+        <button type="button" class="expertise-card" aria-pressed="false">
+            <span class="expertise-card-inner">
+                <span class="expertise-card-front">
+                    <strong>AI Agent & Workflow Design</strong>
+                    <span data-en="Structuring agent responsibilities, task sequences, workflow logic and interactions between AI components and human decision-makers."
+                          data-fr="Structurer les responsabilités des agents, les séquences de tâches, la logique des workflows et les interactions avec les décideurs humains.">
+                        Structuring agent responsibilities, task sequences, workflow logic and interactions between AI components and human decision-makers.
+                    </span>
+                    <small data-en="Discover more ↗" data-fr="En savoir plus ↗">Discover more ↗</small>
+                </span>
+                <span class="expertise-card-back">
+                    <strong data-en="Structure the process" data-fr="Structurer le processus">Structure the process</strong>
+                    <span data-en="Break the work into defined tasks, assign responsibilities, map interactions and identify where human review is needed."
+                          data-fr="Décomposer le travail en tâches définies, répartir les responsabilités, organiser les interactions et déterminer où une vérification humaine est nécessaire.">
+                        Break the work into defined tasks, assign responsibilities, map interactions and identify where human review is needed.
+                    </span>
+                    <small data-en="Back ↶" data-fr="Retour ↶">Back ↶</small>
+                </span>
+            </span>
+        </button>
+
+        <button type="button" class="expertise-card" aria-pressed="false">
+            <span class="expertise-card-inner">
+                <span class="expertise-card-front">
+                    <strong>LLM Systems & Prompt Design</strong>
+                    <span data-en="Designing structured prompts, system instructions and task-specific guidance to improve LLM consistency and output relevance."
+                          data-fr="Concevoir des prompts structurés, des instructions système et des consignes adaptées pour améliorer la cohérence des LLM et la pertinence des résultats.">
+                        Designing structured prompts, system instructions and task-specific guidance to improve LLM consistency and output relevance.
+                    </span>
+                    <small data-en="Discover more ↗" data-fr="En savoir plus ↗">Discover more ↗</small>
+                </span>
+                <span class="expertise-card-back">
+                    <strong data-en="Define clear instructions" data-fr="Définir des consignes claires">Define clear instructions</strong>
+                    <span data-en="Set task boundaries, expected outputs and precise instructions so each LLM step has a clear purpose."
+                          data-fr="Définir les limites des tâches, les résultats attendus et des instructions précises afin que chaque étape du LLM ait un objectif clair.">
+                        Set task boundaries, expected outputs and precise instructions so each LLM step has a clear purpose.
+                    </span>
+                    <small data-en="Back ↶" data-fr="Retour ↶">Back ↶</small>
+                </span>
+            </span>
+        </button>
+
+        <button type="button" class="expertise-card" aria-pressed="false">
+            <span class="expertise-card-inner">
+                <span class="expertise-card-front">
+                    <strong>AI Evaluation</strong>
+                    <span data-en="Defining evaluation criteria, testing AI outputs, analysing errors and assessing performance against expected requirements."
+                          data-fr="Définir des critères d’évaluation, tester les résultats de l’IA, analyser les erreurs et évaluer les performances au regard des exigences.">
+                        Defining evaluation criteria, testing AI outputs, analysing errors and assessing performance against expected requirements.
+                    </span>
+                    <small data-en="Discover more ↗" data-fr="En savoir plus ↗">Discover more ↗</small>
+                </span>
+                <span class="expertise-card-back">
+                    <strong data-en="Test before acceptance" data-fr="Tester avant validation">Test before acceptance</strong>
+                    <span data-en="Compare outputs with defined requirements, document inconsistencies and identify limitations that need attention."
+                          data-fr="Comparer les résultats aux exigences définies, documenter les incohérences et repérer les limites qui nécessitent une attention particulière.">
+                        Compare outputs with defined requirements, document inconsistencies and identify limitations that need attention.
+                    </span>
+                    <small data-en="Back ↶" data-fr="Retour ↶">Back ↶</small>
+                </span>
+            </span>
+        </button>
+
+        <button type="button" class="expertise-card" aria-pressed="false">
+            <span class="expertise-card-inner">
+                <span class="expertise-card-front">
+                    <strong>Human Oversight</strong>
+                    <span data-en="Establishing human review points, validation responsibilities and decision controls throughout AI-driven workflows."
+                          data-fr="Définir les points de contrôle humain, les responsabilités de validation et les mécanismes de décision dans les workflows intégrant l’IA.">
+                        Establishing human review points, validation responsibilities and decision controls throughout AI-driven workflows.
+                    </span>
+                    <small data-en="Discover more ↗" data-fr="En savoir plus ↗">Discover more ↗</small>
+                </span>
+                <span class="expertise-card-back">
+                    <strong data-en="Keep people accountable" data-fr="Maintenir la responsabilité humaine">Keep people accountable</strong>
+                    <span data-en="Ensure that people can review evidence, validate outputs and retain responsibility for final decisions."
+                          data-fr="Veiller à ce que les personnes puissent examiner les éléments de preuve, valider les résultats et conserver la responsabilité des décisions finales.">
+                        Ensure that people can review evidence, validate outputs and retain responsibility for final decisions.
+                    </span>
+                    <small data-en="Back ↶" data-fr="Retour ↶">Back ↶</small>
+                </span>
+            </span>
+        </button>
+
+        <button type="button" class="expertise-card" aria-pressed="false">
+            <span class="expertise-card-inner">
+                <span class="expertise-card-front">
+                    <strong>Evidence Traceability</strong>
+                    <span data-en="Tracing AI-generated findings to source evidence, documenting information gaps and conflicting data."
+                          data-fr="Relier les constats générés par l’IA aux sources, documenter les informations manquantes et les données contradictoires.">
+                        Tracing AI-generated findings to source evidence, documenting information gaps and conflicting data.
+                    </span>
+                    <small data-en="Discover more ↗" data-fr="En savoir plus ↗">Discover more ↗</small>
+                </span>
+                <span class="expertise-card-back">
+                    <strong data-en="Keep evidence connected" data-fr="Garder le lien avec les preuves">Keep evidence connected</strong>
+                    <span data-en="Maintain clear links between source material, analysis and findings, including information that could not be established."
+                          data-fr="Maintenir des liens clairs entre les sources, l’analyse et les constats, y compris lorsque certaines informations n’ont pas pu être établies.">
+                        Maintain clear links between source material, analysis and findings, including information that could not be established.
+                    </span>
+                    <small data-en="Back ↶" data-fr="Retour ↶">Back ↶</small>
+                </span>
+            </span>
+        </button>
 
     </div>
 </section>
-        
 
 <section id="projects">
 

@@ -25,3 +25,14 @@ document.addEventListener("DOMContentLoaded", () => {
 
     setLanguage("en");
 });
+
+document.addEventListener("DOMContentLoaded", () => {
+    const expertiseCards = document.querySelectorAll(".expertise-card");
+
+    expertiseCards.forEach((card) => {
+        card.addEventListener("click", () => {
+            const isFlipped = card.classList.toggle("is-flipped");
+            card.setAttribute("aria-pressed", isFlipped);
+        });
+    });
+});
